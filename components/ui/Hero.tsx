@@ -16,7 +16,7 @@ export default function Hero() {
     <section className="max-w-6xl mx-auto px-4 py-10 text-center space-y-4">
       <div className="inline-flex items-center gap-3">
         <Image src={Brand} alt="Brand" width={40} height={40} />
-        <h1 className="text-3xl sm:text-4xl font-bold">
+        <h1 className="text-xl md:text-4xl font-bold">
           Build, test, and grow — faster
         </h1>
       </div>

@@ -43,9 +43,9 @@ export default function Page() {
       ) : (
         <div className="flex items-center justify-center h-screen">
           <Loader
-            className={`animate-spin h-12 w-12 ${
-              resolvedTheme === "dark" ? "text-gray-300" : "text-gray-500 "
-            }`}
+            className={`animate-spin h-12 w-12 
+               "text-gray-500 "
+            `}
           />
         </div>
       )}
